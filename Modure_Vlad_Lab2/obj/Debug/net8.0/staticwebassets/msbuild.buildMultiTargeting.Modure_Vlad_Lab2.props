@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/Modure_Vlad_Lab2.props" />
+</Project>

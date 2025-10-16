@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourceManagerImpl" format="xml" multifile-model="true">
+    <data-source source="LOCAL" name="Modure_Vlad_Lab2Context-7f3a184a-e55d-4026-946f-0b24139d6532" uuid="11138308-8c80-4a65-8ba7-0613623d4bfa">
+      <driver-ref>sqlite.xerial</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-driver>org.sqlite.JDBC</jdbc-driver>
+      <jdbc-url>jdbc:sqlite:$PROJECT_DIR$/Modure_Vlad_Lab2/Modure_Vlad_Lab2Context-7f3a184a-e55d-4026-946f-0b24139d6532.db</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+    </data-source>
+  </component>
+</project>
