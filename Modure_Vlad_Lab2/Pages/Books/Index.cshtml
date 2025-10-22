@@ -1,4 +1,4 @@
-@page
+@page "/"
 @model Modure_Vlad_Lab2.Pages.Books.IndexModel
 
 @{
@@ -30,15 +30,20 @@
             @Html.DisplayNameFor(model => model.Book[0].Publisher.PublisherName)
         </th>
         <th>
-            @Html.DisplayNameFor(model => model.Book[0].Author.LastName)
+            @Html.DisplayNameFor(model => model.Book[0].BookCategories)
         </th>
-
     </tr>
     </thead>
     <tbody>
-    @foreach (var item in Model.Book)
+    @foreach (var item in Model.BookD.Books)
     {
-        <tr>
+        string selectedRow = "";
+        if (item.ID == Model.BookID)
+        {
+            selectedRow = "table-success";
+        }
+
+        <tr class="@selectedRow">
             <td>
                 @Html.DisplayFor(modelItem => item.Title)
             </td>
@@ -54,7 +59,17 @@
             <td>
                 @Html.DisplayFor(modelItem => item.Publisher.PublisherName)
             </td>
-           
+
+            <td>
+                @{
+                    foreach (var category in item.BookCategories)
+                    {
+                        @category.Category.ID
+                        @: @category.Category.CategoryName <br/>
+                    }
+                }
+            </td>
+
             <td>
                 <a asp-page="./Edit" asp-route-id="@item.ID">Edit</a> |
                 <a asp-page="./Details" asp-route-id="@item.ID">Details</a> |
