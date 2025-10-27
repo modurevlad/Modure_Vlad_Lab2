@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Modure_Vlad_Lab2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+40b07b08824565305f19945f58f1748454f7c115")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8fa7f359a23899eed542e47419fcd2b73f2c5976")]
 [assembly: System.Reflection.AssemblyProductAttribute("Modure_Vlad_Lab2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Modure_Vlad_Lab2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
