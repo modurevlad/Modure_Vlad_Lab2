@@ -9,11 +9,15 @@
     <ItemGroup>
       <Folder Include="Pages\Authors\" />
       <Folder Include="Pages\Books\" />
+      <Folder Include="Pages\Borrowings\" />
       <Folder Include="Pages\Categories\" />
+      <Folder Include="Pages\Members\" />
       <Folder Include="Pages\Publishers\" />
     </ItemGroup>
 
     <ItemGroup>
+      <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="8.0.21" />
+      <PackageReference Include="Microsoft.AspNetCore.Identity.UI" Version="8.0.21" />
       <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="8.0.21" />
       <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.21" />
       <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.21">

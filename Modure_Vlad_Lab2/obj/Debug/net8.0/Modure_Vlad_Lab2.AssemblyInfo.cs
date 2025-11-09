@@ -10,10 +10,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.AspNetCore.Identity.UI.UIFrameworkAttribute("Bootstrap5")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("Modure_Vlad_Lab2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8fa7f359a23899eed542e47419fcd2b73f2c5976")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+16ef2fcdde57334b0fa36e7e9e6f5e320a39a61d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Modure_Vlad_Lab2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Modure_Vlad_Lab2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

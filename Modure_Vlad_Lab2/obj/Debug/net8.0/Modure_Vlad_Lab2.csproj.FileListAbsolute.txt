@@ -9,6 +9,10 @@
 /Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/bin/Debug/net8.0/Azure.Core.dll
 /Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/bin/Debug/net8.0/Azure.Identity.dll
 /Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/bin/Debug/net8.0/Humanizer.dll
+/Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/bin/Debug/net8.0/Microsoft.AspNetCore.Cryptography.Internal.dll
+/Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/bin/Debug/net8.0/Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+/Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/bin/Debug/net8.0/Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+/Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/bin/Debug/net8.0/Microsoft.AspNetCore.Identity.UI.dll
 /Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/bin/Debug/net8.0/Microsoft.AspNetCore.Razor.Language.dll
 /Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/bin/Debug/net8.0/Microsoft.Bcl.AsyncInterfaces.dll
 /Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/bin/Debug/net8.0/Microsoft.Build.dll
@@ -37,6 +41,9 @@
 /Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.dll
 /Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
 /Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/bin/Debug/net8.0/Microsoft.Extensions.DependencyModel.dll
+/Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/bin/Debug/net8.0/Microsoft.Extensions.FileProviders.Embedded.dll
+/Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/bin/Debug/net8.0/Microsoft.Extensions.Identity.Core.dll
+/Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/bin/Debug/net8.0/Microsoft.Extensions.Identity.Stores.dll
 /Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/bin/Debug/net8.0/Microsoft.Extensions.Logging.dll
 /Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/bin/Debug/net8.0/Microsoft.Extensions.Logging.Abstractions.dll
 /Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/bin/Debug/net8.0/Microsoft.Extensions.Options.dll
@@ -263,9 +270,11 @@
 /Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/obj/Debug/net8.0/Modure_Vlad_Lab2.AssemblyInfoInputs.cache
 /Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/obj/Debug/net8.0/Modure_Vlad_Lab2.AssemblyInfo.cs
 /Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/obj/Debug/net8.0/Modure_Vlad_Lab2.csproj.CoreCompileInputs.cache
+/Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/obj/Debug/net8.0/Modure_Vlad_Lab2.MvcApplicationPartsAssemblyInfo.cs
 /Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/obj/Debug/net8.0/Modure_Vlad_Lab2.MvcApplicationPartsAssemblyInfo.cache
 /Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/obj/Debug/net8.0/Modure_Vlad_Lab2.RazorAssemblyInfo.cache
 /Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/obj/Debug/net8.0/Modure_Vlad_Lab2.RazorAssemblyInfo.cs
+/Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/obj/Debug/net8.0/Modure_Vlad_Lab2.sourcelink.json
 /Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/obj/Debug/net8.0/staticwebassets.build.json
 /Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/obj/Debug/net8.0/staticwebassets.development.json
 /Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/obj/Debug/net8.0/staticwebassets/msbuild.Modure_Vlad_Lab2.Microsoft.AspNetCore.StaticWebAssets.props
@@ -282,4 +291,3 @@
 /Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/obj/Debug/net8.0/Modure_Vlad_Lab2.pdb
 /Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/obj/Debug/net8.0/Modure_Vlad_Lab2.genruntimeconfig.cache
 /Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/obj/Debug/net8.0/ref/Modure_Vlad_Lab2.dll
-/Users/modurevlad/RiderProjects/Modure_Vlad_Lab2/Modure_Vlad_Lab2/obj/Debug/net8.0/Modure_Vlad_Lab2.sourcelink.json
