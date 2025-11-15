@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.EntityFrameworkCore;
@@ -10,6 +11,7 @@ using Modure_Vlad_Lab2.Models;
 
 namespace Modure_Vlad_Lab2.Pages.Books
 {
+    [Authorize(Roles = "Admin")]
     public class DeleteModel : PageModel
     {
         private readonly Modure_Vlad_Lab2.Data.Modure_Vlad_Lab2Context _context;
@@ -19,8 +21,7 @@ namespace Modure_Vlad_Lab2.Pages.Books
             _context = context;
         }
 
-        [BindProperty]
-        public Book Book { get; set; } = default!;
+        [BindProperty] public Book Book { get; set; } = default!;
 
         public async Task<IActionResult> OnGetAsync(int? id)
         {
@@ -39,6 +40,7 @@ namespace Modure_Vlad_Lab2.Pages.Books
             {
                 Book = book;
             }
+
             return Page();
         }
 
